@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html> 
+<body>
+<h2>Mi calculadora</h2>
+<input type="number" id="num1">
+<input type="number" id="num2">
+<button onclick="sumar()">sumar
+</button>
+<button onclick="restar()">restar</botton>
+<button onclick="multiplicar()">multiplicar</button>
+<button onclick="dividir()">Dividir</button>
+<p id="resultado"><</p> <!-- AQUI SE MUESTRA -->
+<script>
+function sumar() { 
+let a = Number(document.getElementById("num1").value);
+let b = Number(document.getElementById("num2").value); 
+document.getElementById("resultado").innerText="Resultado: " + (a + b);
+alert("resultado: "+ (a + b));
+}
+function restar() {
+  let a = Number(document.getElementById("num1").value);
+  let b = Number(document.getElementById("num2").value);
+  document.getElementById("resultado").innerText="Resultado: " + (a - b);
+  alert("resultado: "+ (a - b));}
+  function multiplicar() { 
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("resultado").innerText="Resultado: " + (a * b);
+    alert("Resultado: "+ (a * b));}
+function dividir() {
+  let a = Number(document.getElementById("num1").value);
+  let b = Number(document.getElementById("num2").value);
+  
+  if (b === 0) {
+    alert("No se puede dividir para cero");
+    document.getElementById("resultado").innerText =
+      "Error: división para cero";
+  } else {
+    document.getElementById("resultado").innerText =
+      "Resultado: " + (a / b);
+    alert("Resultado: " + (a / b));
+  }
+}
+</script>
+</body>
+</html>
